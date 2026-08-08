@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /assets/
+Disallow: /privacy-policy.html
+Disallow: /terms.html
+
+Sitemap: https://www.eurochinaauto.com/sitemap.xml

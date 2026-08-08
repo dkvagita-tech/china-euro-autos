@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="EuroChina Auto Group logo">
+  <defs>
+    <linearGradient id="lg-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7E6AC"/>
+      <stop offset="0.45" stop-color="#D8B25A"/>
+      <stop offset="1" stop-color="#8E6C24"/>
+    </linearGradient>
+    <linearGradient id="lg-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#161B26"/>
+      <stop offset="1" stop-color="#0A0C12"/>
+    </linearGradient>
+    <radialGradient id="lg-glow" cx="0.5" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="rgba(216,178,90,0.28)"/>
+      <stop offset="1" stop-color="rgba(216,178,90,0)"/>
+    </radialGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#lg-bg)" stroke="url(#lg-gold)" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#lg-glow)"/>
+  <path d="M13 44 C 13 38, 16 33, 24 30 C 27 29, 32 29, 37 30" fill="none" stroke="rgba(89,196,245,0.85)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M37 19 C 30 19, 24 22, 21 27" fill="none" stroke="rgba(89,196,245,0.55)" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1 4"/>
+  <path d="M16 33.5 L 24 25.5 L 32 33.5 L 24 41.5 Z" fill="url(#lg-gold)"/>
+  <path d="M45 32.5 L 49 29.2 L 53 32.5 L 49 35.8 Z" fill="url(#lg-gold)"/>
+  <path d="M32 33.5 L 45 33.2" stroke="url(#lg-gold)" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M46 33.3 L 51 28.6" stroke="url(#lg-gold)" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M44 37.5 L 51 40.2" stroke="url(#lg-gold)" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

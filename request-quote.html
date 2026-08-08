@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a Quote — EuroChina Auto Group</title>
+  <meta name="description" content="Request a vehicle export quote from EuroChina Auto Group. Tell us the model, destination and budget — get pricing and a timeline within 24 hours.">
+  <link rel="canonical" href="https://www.eurochinaauto.com/request-quote.html">
+  <meta property="og:title" content="Request a Quote — EuroChina Auto Group">
+  <meta name="theme-color" content="#06070B">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <div class="loader" role="status" aria-label="Loading"><div><img class="loader__mark" src="assets/img/logo.svg" alt="" width="72" height="72"><div class="loader__bar"></div></div></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div id="site-header" data-active="quote"></div>
+  <div id="site-drawer"></div>
+
+  <main>
+    <section class="page-hero page-hero--short" id="top">
+      <div class="aurora" aria-hidden="true">
+        <div class="aurora__orb aurora__orb--gold"></div>
+        <div class="aurora__orb aurora__orb--cyan"></div>
+      </div>
+      <div class="bg-grid" aria-hidden="true"></div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Request a Quote</span></nav>
+        <h1 class="page-hero__title" data-reveal>Tell us what you want. <span class="accent">We'll price it in 24h.</span></h1>
+        <p class="page-hero__lede" data-reveal>Three quick steps. No obligation — we'll come back with a transparent quote covering vehicle, shipping, customs assistance and delivery.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container--narrow">
+        <form class="wizard" data-wizard data-quote novalidate>
+          <div class="wizard__steps" role="tablist" aria-label="Quote steps">
+            <div class="wizard__dot is-active" role="tab" aria-label="Step 1"></div>
+            <div class="wizard__dot" role="tab" aria-label="Step 2"></div>
+            <div class="wizard__dot" role="tab" aria-label="Step 3"></div>
+          </div>
+
+          <!-- Step 1: vehicle -->
+          <div class="wizard__panel is-active">
+            <p class="wizard__label">Step 1 of 3</p>
+            <h2 class="wizard__title">The vehicle</h2>
+            <div class="grid grid-2 mt-6" style="grid-gap:20px">
+              <div class="field">
+                <label class="field__label" for="q-make">Manufacturer <span class="req">*</span></label>
+                <input class="field__input" id="q-make" name="make" type="text" placeholder="e.g. NIO, BYD, Geely" required>
+                <span class="field__error">Please tell us the make.</span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="q-model">Model & trim <span class="req">*</span></label>
+                <input class="field__input" id="q-model" name="model" type="text" placeholder="e.g. ET7 Premium" required>
+                <span class="field__error">Model and trim are required.</span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="q-category">Category</label>
+                <select class="field__select" id="q-category" name="category">
+                  <option>Luxury sedan</option>
+                  <option>Electric vehicle</option>
+                  <option>SUV</option>
+                  <option>Sports car</option>
+                  <option>Executive / chauffeur</option>
+                  <option>Commercial</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field__label" for="q-qty">Quantity</label>
+                <select class="field__select" id="q-qty" name="quantity">
+                  <option>1</option><option>2–5</option><option>6–20</option><option>21+</option>
+                </select>
+              </div>
+            </div>
+            <div class="flex gap-3 justify-end mt-6">
+              <button class="btn btn--gold" type="button" data-wiz-next>Continue</button>
+            </div>
+          </div>
+
+          <!-- Step 2: destination -->
+          <div class="wizard__panel">
+            <p class="wizard__label">Step 2 of 3</p>
+            <h2 class="wizard__title">Destination & timing</h2>
+            <div class="grid grid-2 mt-6" style="grid-gap:20px">
+              <div class="field">
+                <label class="field__label" for="q-country">Destination country <span class="req">*</span></label>
+                <select class="field__select" id="q-country" name="country" required>
+                  <option value="">Select…</option>
+                  <option>Germany</option><option>France</option><option>Italy</option>
+                  <option>Spain</option><option>Netherlands</option><option>United Kingdom</option>
+                  <option>Switzerland</option><option>Austria</option><option>Other EU</option>
+                  <option>United States</option><option>UAE</option><option>Other</option>
+                </select>
+                <span class="field__error">Where should the car go?</span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="q-port">Destination port / city</label>
+                <input class="field__input" id="q-port" name="port" type="text" placeholder="e.g. Hamburg, Rotterdam, LA">
+              </div>
+              <div class="field">
+                <label class="field__label" for="q-ship">Preferred shipping</label>
+                <select class="field__select" id="q-ship" name="shipping">
+                  <option>Ro-Ro (fastest)</option><option>Container</option><option>Not sure — advise me</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field__label" for="q-when">Desired delivery</label>
+                <select class="field__select" id="q-when" name="when">
+                  <option>As soon as possible</option><option>Within 1 month</option><option>Within 2 months</option><option>3 months+</option>
+                </select>
+              </div>
+            </div>
+            <div class="flex gap-3 justify-between mt-6">
+              <button class="btn btn--ghost" type="button" data-wiz-back>Back</button>
+              <button class="btn btn--gold" type="button" data-wiz-next>Continue</button>
+            </div>
+          </div>
+
+          <!-- Step 3: contact -->
+          <div class="wizard__panel">
+            <p class="wizard__label">Step 3 of 3</p>
+            <h2 class="wizard__title">Your details</h2>
+            <div class="grid grid-2 mt-6" style="grid-gap:20px">
+              <div class="field">
+                <label class="field__label" for="q-name">Full name <span class="req">*</span></label>
+                <input class="field__input" id="q-name" name="name" type="text" placeholder="Jane Smith" required>
+                <span class="field__error">Please enter your name.</span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="q-email">Work email <span class="req">*</span></label>
+                <input class="field__input" id="q-email" name="email" type="email" placeholder="you@company.com" required>
+                <span class="field__error">Enter a valid email.</span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="q-phone">Phone / WhatsApp</label>
+                <input class="field__input" id="q-phone" name="phone" type="tel" placeholder="+49 …" required>
+                <span class="field__error">Enter a phone number.</span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="q-budget">Budget range</label>
+                <select class="field__select" id="q-budget" name="budget">
+                  <option>Under €50,000</option><option>€50k – €100k</option><option>€100k – €200k</option><option>€200k+</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label class="field__label" for="q-notes">Anything else?</label>
+                <textarea class="field__textarea" id="q-notes" name="notes" placeholder="Color, options, financing, homologation needs…"></textarea>
+              </div>
+            </div>
+            <label class="checkbox-row mt-4">
+              <input type="checkbox" name="consent" required><span>I agree to be contacted about this request and accept the <a class="link" href="privacy-policy.html">privacy policy</a>. <span class="req">*</span></span>
+            </label>
+            <div class="flex gap-3 justify-between mt-6">
+              <button class="btn btn--ghost" type="button" data-wiz-back>Back</button>
+              <button class="btn btn--gold" type="submit">Request quote</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="glass-card glass-card--pad mt-8" data-reveal>
+          <h3 class="feature-title">What happens next?</h3>
+          <div class="grid grid-3 mt-4">
+            <div class="step-num"><span>1</span><p class="text-2 mt-2"><strong>24h</strong> — a sales manager checks availability and pricing.</p></div>
+            <div class="step-num"><span>2</span><p class="text-2 mt-2"><strong>48h</strong> — you receive an itemized quote: vehicle, freight, customs assist, insurance, delivery.</p></div>
+            <div class="step-num"><span>3</span><p class="text-2 mt-2"><strong>2–3 weeks</strong> — 30% deposit secures the vehicle and the shipping slot.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <div class="float-actions">
+    <a class="float-btn float-btn--whatsapp" href="https://wa.me/8613800004455?text=Hello%20EuroChina%20Auto%20Group" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="icon"><use href="assets/icons/icons.svg#i-whatsapp"></use></svg></a>
+    <a class="float-btn float-btn--call" href="tel:+494055501890" aria-label="Call EuroChina Auto Group"><svg class="icon"><use href="assets/icons/icons.svg#i-phone"></use></svg></a>
+  </div>
+  <button class="back-top" type="button" aria-label="Back to top"><svg class="icon"><use href="assets/icons/icons.svg#i-arrow-up"></use></svg></button>
+
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
